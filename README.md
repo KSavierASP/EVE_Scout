@@ -7,7 +7,7 @@
 
 Если вы не хотите устанавливать Python, просто скачайте готовый исполняемый файл:
 
-👉 **[Скачать последнюю версию WH_Scout.exe](https://github.com)**
+👉 **[Скачать последнюю версию WH_Scout.exe]([https://github.com](https://github.com/KSavierASP/EVE_Scout/releases/tag/v0.0.1))**
 
    Как запустить:
 1. Перейдите по ссылке выше и скачайте файл **`WH_Scout.exe`** из раздела **Assets**.
